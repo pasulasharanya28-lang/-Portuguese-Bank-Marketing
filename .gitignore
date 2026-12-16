@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files (download separately; do not commit unless you have permission)
+bank-additional-full.csv
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
